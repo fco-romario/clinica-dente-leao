@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Dente-de-Leão | Dentista em São Paulo (site de exemplo)</title>
+<meta name="description" content="Site de demonstração de uma clínica odontológica fictícia: tratamentos, localização e agendamento pelo WhatsApp.">
+<!-- Remover a linha abaixo no site de um cliente real -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#173f35">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23173f35'/><circle cx='16' cy='16' r='7' fill='%23f7c62f'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<p class="aviso">Site de demonstração. A clínica, os contatos e o endereço são fictícios.</p>
+
+<header class="topo">
+  <div class="largura topo-linha">
+    <a class="marca" href="#inicio"><span class="marca-flor" aria-hidden="true"></span>Dente-de-Leão</a>
+    <nav aria-label="Principal">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#primeira-consulta">Primeira consulta</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#onde-fica">Onde fica</a>
+    </nav>
+    <a class="botao botao-menor" href="#agendar">Agendar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="abertura" id="inicio">
+    <div class="largura abertura-grade">
+      <div class="abertura-texto">
+        <h1>Ir ao dentista pode ser leve.</h1>
+        <p>Atendimento para adultos e crianças, com hora marcada e cada etapa explicada antes de começar.</p>
+        <div class="acoes">
+          <a class="botao" data-whatsapp="Olá! Gostaria de agendar uma avaliação." href="https://wa.me/" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+          <a class="link" href="#onde-fica">Ver como chegar</a>
+        </div>
+      </div>
+      <svg class="flor" id="flor" viewBox="0 0 560 600" aria-hidden="true"></svg>
+    </div>
+  </section>
+
+  <section class="largura secao" id="tratamentos">
+    <h2>Tratamentos</h2>
+    <p class="intro">Não sabe qual é o seu caso? Marque uma avaliação e decidimos juntos.</p>
+    <ul class="tratamentos">
+      <li><h3>Limpeza e prevenção</h3><p>Remoção de placa e tártaro, aplicação de flúor e orientação de escovação.</p></li>
+      <li><h3>Restaurações</h3><p>Tratamento de cáries e dentes quebrados com resina da cor do dente.</p></li>
+      <li><h3>Canal</h3><p>Tratamento da parte interna do dente, feito com anestesia local.</p></li>
+      <li><h3>Aparelhos e alinhadores</h3><p>Correção da mordida e da posição dos dentes, com acompanhamento periódico.</p></li>
+      <li><h3>Implantes e próteses</h3><p>Reposição de dentes perdidos, planejada a partir de exames de imagem.</p></li>
+      <li><h3>Odontopediatria</h3><p>Consultas no ritmo da criança, desde o nascimento do primeiro dente.</p></li>
+    </ul>
+  </section>
+
+  <section class="visita" id="primeira-consulta">
+    <div class="largura visita-grade">
+      <h2>Como é a primeira consulta</h2>
+      <ol>
+        <li><h3>Conversa</h3><p>Você conta o que incomoda, seu histórico de saúde e, se for o caso, o que dá medo.</p></li>
+        <li><h3>Exame</h3><p>Avaliamos dentes, gengiva e mordida. Se precisar de radiografia, explicamos o motivo.</p></li>
+        <li><h3>Plano por escrito</h3><p>Você leva para casa as opções, as etapas e os valores, e decide com calma.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="largura secao duvidas" id="duvidas">
+    <h2>Dúvidas comuns</h2>
+    <div>
+      <details open><summary>Vocês atendem convênio?</summary><p>Atendemos particular e emitimos recibo para pedido de reembolso. Consulte as regras do seu plano.</p></details>
+      <details><summary>Estou com dor. Consigo ser atendido hoje?</summary><p>Mande uma mensagem contando o que está sentindo. Reservamos horários para urgências em dias úteis.</p></details>
+      <details><summary>Com que idade levar a criança?</summary><p>A primeira visita costuma ser indicada quando nasce o primeiro dente, ou até o primeiro aniversário.</p></details>
+      <details><summary>Tenho muito medo de dentista. E agora?</summary><p>Avise ao agendar. A primeira consulta pode ser só uma conversa, sem nenhum procedimento.</p></details>
+    </div>
+  </section>
+
+  <section class="agendar" id="agendar">
+    <div class="largura agendar-grade">
+      <div>
+        <h2>Marque sua avaliação</h2>
+        <p>Preencha e o WhatsApp abre com a mensagem pronta. Você confere antes de enviar.</p>
+      </div>
+      <form id="formulario">
+        <label for="nome">Seu nome</label>
+        <input id="nome" name="nome" autocomplete="name" required maxlength="80">
+        <label for="motivo">Motivo da consulta</label>
+        <select id="motivo" name="motivo">
+          <option>Avaliação geral</option><option>Limpeza</option><option>Dor ou urgência</option><option>Aparelho ou alinhador</option><option>Implante ou prótese</option><option>Consulta infantil</option>
+        </select>
+        <label for="periodo">Melhor período</label>
+        <select id="periodo" name="periodo"><option>Manhã</option><option>Tarde</option><option>Sábado</option></select>
+        <button class="botao" type="submit">Continuar no WhatsApp</button>
+        <p class="nota">Este site não guarda os dados do formulário.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="largura secao local" id="onde-fica">
+    <div>
+      <h2>Onde fica</h2>
+      <address>Praça da Sé, s/n<br>Centro, São Paulo, SP<br><small>Endereço ilustrativo</small></address>
+      <dl>
+        <div><dt>Segunda a sexta</dt><dd>8h às 19h</dd></div>
+        <div><dt>Sábado</dt><dd>8h às 13h</dd></div>
+        <div><dt>Domingo</dt><dd>Fechado</dd></div>
+      </dl>
+      <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Pra%C3%A7a+da+S%C3%A9%2C+S%C3%A3o+Paulo" target="_blank" rel="noopener">Traçar rota no Google Maps</a>
+    </div>
+    <iframe title="Mapa da localização da clínica" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pra%C3%A7a+da+S%C3%A9%2C+S%C3%A3o+Paulo&amp;z=16&amp;hl=pt-BR&amp;output=embed"></iframe>
+  </section>
+</main>
+
+<footer>
+  <div class="largura rodape">
+    <p><strong>Clínica Dente-de-Leão</strong><br>Telefone: (11) 00000-0000</p>
+    <p>Responsável técnica: Dra. Nome Sobrenome<br>CRO-SP 00000 · EPAO 00000</p>
+    <p>Clínica fictícia, criada para demonstração.</p>
+  </div>
+</footer>
+
+<a class="flutuante" data-whatsapp="Olá! Vim pelo site e gostaria de uma informação." href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>
